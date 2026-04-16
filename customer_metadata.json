@@ -1,0 +1,8002 @@
+[
+  {
+    "customer_id": "CUST00001",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 160626.98
+  },
+  {
+    "customer_id": "CUST00002",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 57869.57
+  },
+  {
+    "customer_id": "CUST00003",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 50144.73
+  },
+  {
+    "customer_id": "CUST00004",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 197515.0
+  },
+  {
+    "customer_id": "CUST00005",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 80120.84
+  },
+  {
+    "customer_id": "CUST00006",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 268179.11
+  },
+  {
+    "customer_id": "CUST00007",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 165042.27
+  },
+  {
+    "customer_id": "CUST00008",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 76549.8
+  },
+  {
+    "customer_id": "CUST00009",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 132155.28
+  },
+  {
+    "customer_id": "CUST00010",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 450011.39
+  },
+  {
+    "customer_id": "CUST00011",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 155214.59
+  },
+  {
+    "customer_id": "CUST00012",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 139947.04
+  },
+  {
+    "customer_id": "CUST00013",
+    "gender": null,
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 69090.14
+  },
+  {
+    "customer_id": "CUST00014",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 298561.98
+  },
+  {
+    "customer_id": "CUST00015",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 217675.92
+  },
+  {
+    "customer_id": "CUST00016",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 69470.87
+  },
+  {
+    "customer_id": "CUST00017",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 305055.11
+  },
+  {
+    "customer_id": "CUST00018",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 108972.49
+  },
+  {
+    "customer_id": "CUST00019",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 59621.47
+  },
+  {
+    "customer_id": "CUST00020",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 68932.9
+  },
+  {
+    "customer_id": "CUST00021",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00022",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 769904.7
+  },
+  {
+    "customer_id": "CUST00023",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 50926.07
+  },
+  {
+    "customer_id": "CUST00024",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 75862.31
+  },
+  {
+    "customer_id": "CUST00025",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 82974.79
+  },
+  {
+    "customer_id": "CUST00026",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00027",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 75179.44
+  },
+  {
+    "customer_id": "CUST00028",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 171126.57
+  },
+  {
+    "customer_id": "CUST00029",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 115139.7
+  },
+  {
+    "customer_id": "CUST00030",
+    "gender": null,
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 72447.36
+  },
+  {
+    "customer_id": "CUST00031",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 76365.87
+  },
+  {
+    "customer_id": "CUST00032",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 91217.89
+  },
+  {
+    "customer_id": "CUST00033",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 94405.2
+  },
+  {
+    "customer_id": "CUST00034",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 94644.99
+  },
+  {
+    "customer_id": "CUST00035",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00036",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 111104.12
+  },
+  {
+    "customer_id": "CUST00037",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 113082.69
+  },
+  {
+    "customer_id": "CUST00038",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 232366.52
+  },
+  {
+    "customer_id": "CUST00039",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 304367.42
+  },
+  {
+    "customer_id": "CUST00040",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 47165.46
+  },
+  {
+    "customer_id": "CUST00041",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 38278.94
+  },
+  {
+    "customer_id": "CUST00042",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 80045.97
+  },
+  {
+    "customer_id": "CUST00043",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 157925.26
+  },
+  {
+    "customer_id": "CUST00044",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 123697.19
+  },
+  {
+    "customer_id": "CUST00045",
+    "gender": null,
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 185806.26
+  },
+  {
+    "customer_id": "CUST00046",
+    "gender": null,
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 78009.17
+  },
+  {
+    "customer_id": "CUST00047",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 30515.07
+  },
+  {
+    "customer_id": "CUST00048",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 43474.55
+  },
+  {
+    "customer_id": "CUST00049",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 138529.76
+  },
+  {
+    "customer_id": "CUST00050",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 186661.51
+  },
+  {
+    "customer_id": "CUST00051",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 31442.69
+  },
+  {
+    "customer_id": "CUST00052",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 230128.82
+  },
+  {
+    "customer_id": "CUST00053",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 130454.46
+  },
+  {
+    "customer_id": "CUST00054",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00055",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 67772.11
+  },
+  {
+    "customer_id": "CUST00056",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 256451.96
+  },
+  {
+    "customer_id": "CUST00057",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 169092.95
+  },
+  {
+    "customer_id": "CUST00058",
+    "gender": null,
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 132520.69
+  },
+  {
+    "customer_id": "CUST00059",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 63650.25
+  },
+  {
+    "customer_id": "CUST00060",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 260018.68
+  },
+  {
+    "customer_id": "CUST00061",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 100529.92
+  },
+  {
+    "customer_id": "CUST00062",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 118114.58
+  },
+  {
+    "customer_id": "CUST00063",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 103139.29
+  },
+  {
+    "customer_id": "CUST00064",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 62359.4
+  },
+  {
+    "customer_id": "CUST00065",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 119590.97
+  },
+  {
+    "customer_id": "CUST00066",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 149965.89
+  },
+  {
+    "customer_id": "CUST00067",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 75738.02
+  },
+  {
+    "customer_id": "CUST00068",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 113600.82
+  },
+  {
+    "customer_id": "CUST00069",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 102242.19
+  },
+  {
+    "customer_id": "CUST00070",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 170941.86
+  },
+  {
+    "customer_id": "CUST00071",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 82506.74
+  },
+  {
+    "customer_id": "CUST00072",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 113090.38
+  },
+  {
+    "customer_id": "CUST00073",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 128322.47
+  },
+  {
+    "customer_id": "CUST00074",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 81394.24
+  },
+  {
+    "customer_id": "CUST00075",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 60161.46
+  },
+  {
+    "customer_id": "CUST00076",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00077",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 126186.22
+  },
+  {
+    "customer_id": "CUST00078",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 85717.33
+  },
+  {
+    "customer_id": "CUST00079",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00080",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 141844.77
+  },
+  {
+    "customer_id": "CUST00081",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 181987.8
+  },
+  {
+    "customer_id": "CUST00082",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 201799.42
+  },
+  {
+    "customer_id": "CUST00083",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 68357.0
+  },
+  {
+    "customer_id": "CUST00084",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00085",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 344893.12
+  },
+  {
+    "customer_id": "CUST00086",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 106472.51
+  },
+  {
+    "customer_id": "CUST00087",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 94467.76
+  },
+  {
+    "customer_id": "CUST00088",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 83361.63
+  },
+  {
+    "customer_id": "CUST00089",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 52143.02
+  },
+  {
+    "customer_id": "CUST00090",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 163628.21
+  },
+  {
+    "customer_id": "CUST00091",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 94720.27
+  },
+  {
+    "customer_id": "CUST00092",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 90235.13
+  },
+  {
+    "customer_id": "CUST00093",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 149105.0
+  },
+  {
+    "customer_id": "CUST00094",
+    "gender": null,
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 157580.2
+  },
+  {
+    "customer_id": "CUST00095",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 68836.82
+  },
+  {
+    "customer_id": "CUST00096",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 69830.17
+  },
+  {
+    "customer_id": "CUST00097",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 67994.81
+  },
+  {
+    "customer_id": "CUST00098",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 350848.08
+  },
+  {
+    "customer_id": "CUST00099",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 239494.95
+  },
+  {
+    "customer_id": "CUST00100",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 150877.61
+  },
+  {
+    "customer_id": "CUST00101",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 78806.7
+  },
+  {
+    "customer_id": "CUST00102",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 84612.95
+  },
+  {
+    "customer_id": "CUST00103",
+    "gender": null,
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 122769.32
+  },
+  {
+    "customer_id": "CUST00104",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 371564.65
+  },
+  {
+    "customer_id": "CUST00105",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 1398881.34
+  },
+  {
+    "customer_id": "CUST00106",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 133959.84
+  },
+  {
+    "customer_id": "CUST00107",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 21388.56
+  },
+  {
+    "customer_id": "CUST00108",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 760500.16
+  },
+  {
+    "customer_id": "CUST00109",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 42773.89
+  },
+  {
+    "customer_id": "CUST00110",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 73703.31
+  },
+  {
+    "customer_id": "CUST00111",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 101532.23
+  },
+  {
+    "customer_id": "CUST00112",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82350.43
+  },
+  {
+    "customer_id": "CUST00113",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 67401.6
+  },
+  {
+    "customer_id": "CUST00114",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 67763.02
+  },
+  {
+    "customer_id": "CUST00115",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 86974.57
+  },
+  {
+    "customer_id": "CUST00116",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 84725.76
+  },
+  {
+    "customer_id": "CUST00117",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00118",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 95541.22
+  },
+  {
+    "customer_id": "CUST00119",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 212633.56
+  },
+  {
+    "customer_id": "CUST00120",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 353325.69
+  },
+  {
+    "customer_id": "CUST00121",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 114345.97
+  },
+  {
+    "customer_id": "CUST00122",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 103012.52
+  },
+  {
+    "customer_id": "CUST00123",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 91079.3
+  },
+  {
+    "customer_id": "CUST00124",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 64635.16
+  },
+  {
+    "customer_id": "CUST00125",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 90235.2
+  },
+  {
+    "customer_id": "CUST00126",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 37045.25
+  },
+  {
+    "customer_id": "CUST00127",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 601876.81
+  },
+  {
+    "customer_id": "CUST00128",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 124596.46
+  },
+  {
+    "customer_id": "CUST00129",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 64702.74
+  },
+  {
+    "customer_id": "CUST00130",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 316289.95
+  },
+  {
+    "customer_id": "CUST00131",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 91833.59
+  },
+  {
+    "customer_id": "CUST00132",
+    "gender": null,
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 101361.0
+  },
+  {
+    "customer_id": "CUST00133",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 220018.96
+  },
+  {
+    "customer_id": "CUST00134",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 356922.55
+  },
+  {
+    "customer_id": "CUST00135",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 50311.87
+  },
+  {
+    "customer_id": "CUST00136",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 69821.87
+  },
+  {
+    "customer_id": "CUST00137",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 92817.8
+  },
+  {
+    "customer_id": "CUST00138",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 63213.7
+  },
+  {
+    "customer_id": "CUST00139",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 164007.51
+  },
+  {
+    "customer_id": "CUST00140",
+    "gender": null,
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 59172.39
+  },
+  {
+    "customer_id": "CUST00141",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 211073.54
+  },
+  {
+    "customer_id": "CUST00142",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00143",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 198476.49
+  },
+  {
+    "customer_id": "CUST00144",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 59331.62
+  },
+  {
+    "customer_id": "CUST00145",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 78425.42
+  },
+  {
+    "customer_id": "CUST00146",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 169192.32
+  },
+  {
+    "customer_id": "CUST00147",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 151744.87
+  },
+  {
+    "customer_id": "CUST00148",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 83107.04
+  },
+  {
+    "customer_id": "CUST00149",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 90515.87
+  },
+  {
+    "customer_id": "CUST00150",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 76068.63
+  },
+  {
+    "customer_id": "CUST00151",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 89066.06
+  },
+  {
+    "customer_id": "CUST00152",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 55314.79
+  },
+  {
+    "customer_id": "CUST00153",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 50014.56
+  },
+  {
+    "customer_id": "CUST00154",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 180458.9
+  },
+  {
+    "customer_id": "CUST00155",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 87269.59
+  },
+  {
+    "customer_id": "CUST00156",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 196968.02
+  },
+  {
+    "customer_id": "CUST00157",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 141151.76
+  },
+  {
+    "customer_id": "CUST00158",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 119038.98
+  },
+  {
+    "customer_id": "CUST00159",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 64464.31
+  },
+  {
+    "customer_id": "CUST00160",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 47740.35
+  },
+  {
+    "customer_id": "CUST00161",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 75045.87
+  },
+  {
+    "customer_id": "CUST00162",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 247496.18
+  },
+  {
+    "customer_id": "CUST00163",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 168278.25
+  },
+  {
+    "customer_id": "CUST00164",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 70951.48
+  },
+  {
+    "customer_id": "CUST00165",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": null,
+    "annual_income": 75558.61
+  },
+  {
+    "customer_id": "CUST00166",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 56531.11
+  },
+  {
+    "customer_id": "CUST00167",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 39016.84
+  },
+  {
+    "customer_id": "CUST00168",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 104920.69
+  },
+  {
+    "customer_id": "CUST00169",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 277908.29
+  },
+  {
+    "customer_id": "CUST00170",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": null,
+    "annual_income": 280009.73
+  },
+  {
+    "customer_id": "CUST00171",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 142164.82
+  },
+  {
+    "customer_id": "CUST00172",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 68761.31
+  },
+  {
+    "customer_id": "CUST00173",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 41370.03
+  },
+  {
+    "customer_id": "CUST00174",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 185023.35
+  },
+  {
+    "customer_id": "CUST00175",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 129098.39
+  },
+  {
+    "customer_id": "CUST00176",
+    "gender": null,
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 81655.39
+  },
+  {
+    "customer_id": "CUST00177",
+    "gender": null,
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 73867.24
+  },
+  {
+    "customer_id": "CUST00178",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00179",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 60115.75
+  },
+  {
+    "customer_id": "CUST00180",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00181",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 553180.96
+  },
+  {
+    "customer_id": "CUST00182",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 375910.72
+  },
+  {
+    "customer_id": "CUST00183",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 65366.92
+  },
+  {
+    "customer_id": "CUST00184",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 145661.3
+  },
+  {
+    "customer_id": "CUST00185",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 48107.19
+  },
+  {
+    "customer_id": "CUST00186",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 89504.85
+  },
+  {
+    "customer_id": "CUST00187",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 167840.79
+  },
+  {
+    "customer_id": "CUST00188",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 191104.03
+  },
+  {
+    "customer_id": "CUST00189",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 156056.43
+  },
+  {
+    "customer_id": "CUST00190",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00191",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 66199.58
+  },
+  {
+    "customer_id": "CUST00192",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 51709.34
+  },
+  {
+    "customer_id": "CUST00193",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 243355.63
+  },
+  {
+    "customer_id": "CUST00194",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00195",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 117353.21
+  },
+  {
+    "customer_id": "CUST00196",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 198634.54
+  },
+  {
+    "customer_id": "CUST00197",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 140370.24
+  },
+  {
+    "customer_id": "CUST00198",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 91450.18
+  },
+  {
+    "customer_id": "CUST00199",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 154298.15
+  },
+  {
+    "customer_id": "CUST00200",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 67946.25
+  },
+  {
+    "customer_id": "CUST00201",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 213387.63
+  },
+  {
+    "customer_id": "CUST00202",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 230292.46
+  },
+  {
+    "customer_id": "CUST00203",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 71430.33
+  },
+  {
+    "customer_id": "CUST00204",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82242.38
+  },
+  {
+    "customer_id": "CUST00205",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 86712.21
+  },
+  {
+    "customer_id": "CUST00206",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 68780.58
+  },
+  {
+    "customer_id": "CUST00207",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 191147.43
+  },
+  {
+    "customer_id": "CUST00208",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00209",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 995347.77
+  },
+  {
+    "customer_id": "CUST00210",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 45917.37
+  },
+  {
+    "customer_id": "CUST00211",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 118453.85
+  },
+  {
+    "customer_id": "CUST00212",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00213",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 113510.16
+  },
+  {
+    "customer_id": "CUST00214",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 220997.85
+  },
+  {
+    "customer_id": "CUST00215",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 102614.55
+  },
+  {
+    "customer_id": "CUST00216",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 203576.35
+  },
+  {
+    "customer_id": "CUST00217",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 47216.25
+  },
+  {
+    "customer_id": "CUST00218",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 335415.33
+  },
+  {
+    "customer_id": "CUST00219",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 190683.69
+  },
+  {
+    "customer_id": "CUST00220",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 131344.58
+  },
+  {
+    "customer_id": "CUST00221",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 68938.03
+  },
+  {
+    "customer_id": "CUST00222",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 62397.89
+  },
+  {
+    "customer_id": "CUST00223",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 94604.05
+  },
+  {
+    "customer_id": "CUST00224",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 203143.3
+  },
+  {
+    "customer_id": "CUST00225",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 44832.45
+  },
+  {
+    "customer_id": "CUST00226",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 99334.31
+  },
+  {
+    "customer_id": "CUST00227",
+    "gender": null,
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 153358.28
+  },
+  {
+    "customer_id": "CUST00228",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 172406.32
+  },
+  {
+    "customer_id": "CUST00229",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 153083.97
+  },
+  {
+    "customer_id": "CUST00230",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 42169.14
+  },
+  {
+    "customer_id": "CUST00231",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00232",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 102776.93
+  },
+  {
+    "customer_id": "CUST00233",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 51464.26
+  },
+  {
+    "customer_id": "CUST00234",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 97294.63
+  },
+  {
+    "customer_id": "CUST00235",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 30479.24
+  },
+  {
+    "customer_id": "CUST00236",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 139661.76
+  },
+  {
+    "customer_id": "CUST00237",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00238",
+    "gender": null,
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 46070.61
+  },
+  {
+    "customer_id": "CUST00239",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82946.74
+  },
+  {
+    "customer_id": "CUST00240",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 64571.01
+  },
+  {
+    "customer_id": "CUST00241",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 67093.99
+  },
+  {
+    "customer_id": "CUST00242",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 25422.25
+  },
+  {
+    "customer_id": "CUST00243",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 36195.93
+  },
+  {
+    "customer_id": "CUST00244",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 86006.71
+  },
+  {
+    "customer_id": "CUST00245",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 77571.06
+  },
+  {
+    "customer_id": "CUST00246",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 177085.31
+  },
+  {
+    "customer_id": "CUST00247",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00248",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 71956.08
+  },
+  {
+    "customer_id": "CUST00249",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00250",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 87709.21
+  },
+  {
+    "customer_id": "CUST00251",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 104284.54
+  },
+  {
+    "customer_id": "CUST00252",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 77358.32
+  },
+  {
+    "customer_id": "CUST00253",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 139070.03
+  },
+  {
+    "customer_id": "CUST00254",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 392437.51
+  },
+  {
+    "customer_id": "CUST00255",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 60158.24
+  },
+  {
+    "customer_id": "CUST00256",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00257",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 100480.18
+  },
+  {
+    "customer_id": "CUST00258",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 185020.28
+  },
+  {
+    "customer_id": "CUST00259",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 111502.24
+  },
+  {
+    "customer_id": "CUST00260",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 63839.62
+  },
+  {
+    "customer_id": "CUST00261",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 49068.26
+  },
+  {
+    "customer_id": "CUST00262",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 142385.54
+  },
+  {
+    "customer_id": "CUST00263",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 51519.66
+  },
+  {
+    "customer_id": "CUST00264",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 200836.07
+  },
+  {
+    "customer_id": "CUST00265",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00266",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 103987.45
+  },
+  {
+    "customer_id": "CUST00267",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 44920.39
+  },
+  {
+    "customer_id": "CUST00268",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 148033.5
+  },
+  {
+    "customer_id": "CUST00269",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 260422.25
+  },
+  {
+    "customer_id": "CUST00270",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 76492.13
+  },
+  {
+    "customer_id": "CUST00271",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 63250.33
+  },
+  {
+    "customer_id": "CUST00272",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 93412.88
+  },
+  {
+    "customer_id": "CUST00273",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 130635.38
+  },
+  {
+    "customer_id": "CUST00274",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 71773.35
+  },
+  {
+    "customer_id": "CUST00275",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 169315.46
+  },
+  {
+    "customer_id": "CUST00276",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 310652.68
+  },
+  {
+    "customer_id": "CUST00277",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 120348.57
+  },
+  {
+    "customer_id": "CUST00278",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 81227.43
+  },
+  {
+    "customer_id": "CUST00279",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 128540.88
+  },
+  {
+    "customer_id": "CUST00280",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 200061.43
+  },
+  {
+    "customer_id": "CUST00281",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 108638.59
+  },
+  {
+    "customer_id": "CUST00282",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 132065.99
+  },
+  {
+    "customer_id": "CUST00283",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 150671.87
+  },
+  {
+    "customer_id": "CUST00284",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 58380.22
+  },
+  {
+    "customer_id": "CUST00285",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00286",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 44127.16
+  },
+  {
+    "customer_id": "CUST00287",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 66498.94
+  },
+  {
+    "customer_id": "CUST00288",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 196299.62
+  },
+  {
+    "customer_id": "CUST00289",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 166478.45
+  },
+  {
+    "customer_id": "CUST00290",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 83942.89
+  },
+  {
+    "customer_id": "CUST00291",
+    "gender": null,
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 274711.31
+  },
+  {
+    "customer_id": "CUST00292",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 44976.07
+  },
+  {
+    "customer_id": "CUST00293",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 87286.18
+  },
+  {
+    "customer_id": "CUST00294",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 116431.99
+  },
+  {
+    "customer_id": "CUST00295",
+    "gender": null,
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 18307.24
+  },
+  {
+    "customer_id": "CUST00296",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 89805.59
+  },
+  {
+    "customer_id": "CUST00297",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 50276.9
+  },
+  {
+    "customer_id": "CUST00298",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 50968.23
+  },
+  {
+    "customer_id": "CUST00299",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 83839.71
+  },
+  {
+    "customer_id": "CUST00300",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00301",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 60792.65
+  },
+  {
+    "customer_id": "CUST00302",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 33477.56
+  },
+  {
+    "customer_id": "CUST00303",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 106326.76
+  },
+  {
+    "customer_id": "CUST00304",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 105093.78
+  },
+  {
+    "customer_id": "CUST00305",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 80087.19
+  },
+  {
+    "customer_id": "CUST00306",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 179488.62
+  },
+  {
+    "customer_id": "CUST00307",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82644.41
+  },
+  {
+    "customer_id": "CUST00308",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 97358.15
+  },
+  {
+    "customer_id": "CUST00309",
+    "gender": null,
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 57319.69
+  },
+  {
+    "customer_id": "CUST00310",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 24786.03
+  },
+  {
+    "customer_id": "CUST00311",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00312",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 83652.87
+  },
+  {
+    "customer_id": "CUST00313",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 275390.46
+  },
+  {
+    "customer_id": "CUST00314",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 147335.51
+  },
+  {
+    "customer_id": "CUST00315",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 77043.64
+  },
+  {
+    "customer_id": "CUST00316",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 107473.31
+  },
+  {
+    "customer_id": "CUST00317",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 170111.74
+  },
+  {
+    "customer_id": "CUST00318",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 134598.7
+  },
+  {
+    "customer_id": "CUST00319",
+    "gender": null,
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 268698.04
+  },
+  {
+    "customer_id": "CUST00320",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 744723.81
+  },
+  {
+    "customer_id": "CUST00321",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 177197.56
+  },
+  {
+    "customer_id": "CUST00322",
+    "gender": null,
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 76594.2
+  },
+  {
+    "customer_id": "CUST00323",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 110876.24
+  },
+  {
+    "customer_id": "CUST00324",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 70642.96
+  },
+  {
+    "customer_id": "CUST00325",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 90653.07
+  },
+  {
+    "customer_id": "CUST00326",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 112076.53
+  },
+  {
+    "customer_id": "CUST00327",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 140920.64
+  },
+  {
+    "customer_id": "CUST00328",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 102417.64
+  },
+  {
+    "customer_id": "CUST00329",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 22210.27
+  },
+  {
+    "customer_id": "CUST00330",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 94261.75
+  },
+  {
+    "customer_id": "CUST00331",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00332",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 93814.71
+  },
+  {
+    "customer_id": "CUST00333",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00334",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 91847.23
+  },
+  {
+    "customer_id": "CUST00335",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 38438.36
+  },
+  {
+    "customer_id": "CUST00336",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 76132.24
+  },
+  {
+    "customer_id": "CUST00337",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 70610.9
+  },
+  {
+    "customer_id": "CUST00338",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00339",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 48475.26
+  },
+  {
+    "customer_id": "CUST00340",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 98194.66
+  },
+  {
+    "customer_id": "CUST00341",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 81068.04
+  },
+  {
+    "customer_id": "CUST00342",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 213783.08
+  },
+  {
+    "customer_id": "CUST00343",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 47755.89
+  },
+  {
+    "customer_id": "CUST00344",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 114393.69
+  },
+  {
+    "customer_id": "CUST00345",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 951180.81
+  },
+  {
+    "customer_id": "CUST00346",
+    "gender": null,
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 157155.11
+  },
+  {
+    "customer_id": "CUST00347",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 79367.74
+  },
+  {
+    "customer_id": "CUST00348",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 112699.54
+  },
+  {
+    "customer_id": "CUST00349",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00350",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 36716.51
+  },
+  {
+    "customer_id": "CUST00351",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 81095.25
+  },
+  {
+    "customer_id": "CUST00352",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 96799.87
+  },
+  {
+    "customer_id": "CUST00353",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 103854.58
+  },
+  {
+    "customer_id": "CUST00354",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 103094.71
+  },
+  {
+    "customer_id": "CUST00355",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 128349.56
+  },
+  {
+    "customer_id": "CUST00356",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00357",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 69060.82
+  },
+  {
+    "customer_id": "CUST00358",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 124082.64
+  },
+  {
+    "customer_id": "CUST00359",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00360",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00361",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 115945.86
+  },
+  {
+    "customer_id": "CUST00362",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 36017.94
+  },
+  {
+    "customer_id": "CUST00363",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 366350.81
+  },
+  {
+    "customer_id": "CUST00364",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 135027.05
+  },
+  {
+    "customer_id": "CUST00365",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 124524.08
+  },
+  {
+    "customer_id": "CUST00366",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": null,
+    "annual_income": 32079.6
+  },
+  {
+    "customer_id": "CUST00367",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 72933.61
+  },
+  {
+    "customer_id": "CUST00368",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 73139.39
+  },
+  {
+    "customer_id": "CUST00369",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 284894.25
+  },
+  {
+    "customer_id": "CUST00370",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00371",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 36616.12
+  },
+  {
+    "customer_id": "CUST00372",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 130836.19
+  },
+  {
+    "customer_id": "CUST00373",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 40064.96
+  },
+  {
+    "customer_id": "CUST00374",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 37138.15
+  },
+  {
+    "customer_id": "CUST00375",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 129579.94
+  },
+  {
+    "customer_id": "CUST00376",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 154332.01
+  },
+  {
+    "customer_id": "CUST00377",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 129995.12
+  },
+  {
+    "customer_id": "CUST00378",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 304903.18
+  },
+  {
+    "customer_id": "CUST00379",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 123161.47
+  },
+  {
+    "customer_id": "CUST00380",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 109322.39
+  },
+  {
+    "customer_id": "CUST00381",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 47590.78
+  },
+  {
+    "customer_id": "CUST00382",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 165143.19
+  },
+  {
+    "customer_id": "CUST00383",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 36648.71
+  },
+  {
+    "customer_id": "CUST00384",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 331778.03
+  },
+  {
+    "customer_id": "CUST00385",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 166454.75
+  },
+  {
+    "customer_id": "CUST00386",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 526432.51
+  },
+  {
+    "customer_id": "CUST00387",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 124691.36
+  },
+  {
+    "customer_id": "CUST00388",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 171459.03
+  },
+  {
+    "customer_id": "CUST00389",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 83591.52
+  },
+  {
+    "customer_id": "CUST00390",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 96185.34
+  },
+  {
+    "customer_id": "CUST00391",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 52526.85
+  },
+  {
+    "customer_id": "CUST00392",
+    "gender": null,
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 41414.02
+  },
+  {
+    "customer_id": "CUST00393",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 110602.58
+  },
+  {
+    "customer_id": "CUST00394",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 95845.28
+  },
+  {
+    "customer_id": "CUST00395",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 51762.22
+  },
+  {
+    "customer_id": "CUST00396",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00397",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 100657.81
+  },
+  {
+    "customer_id": "CUST00398",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 51232.38
+  },
+  {
+    "customer_id": "CUST00399",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 122270.01
+  },
+  {
+    "customer_id": "CUST00400",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 52195.24
+  },
+  {
+    "customer_id": "CUST00401",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 115094.95
+  },
+  {
+    "customer_id": "CUST00402",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 49492.32
+  },
+  {
+    "customer_id": "CUST00403",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 49617.09
+  },
+  {
+    "customer_id": "CUST00404",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 23924.57
+  },
+  {
+    "customer_id": "CUST00405",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 1094251.49
+  },
+  {
+    "customer_id": "CUST00406",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 236201.1
+  },
+  {
+    "customer_id": "CUST00407",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 228296.04
+  },
+  {
+    "customer_id": "CUST00408",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00409",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 29714.53
+  },
+  {
+    "customer_id": "CUST00410",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 163787.5
+  },
+  {
+    "customer_id": "CUST00411",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 113029.01
+  },
+  {
+    "customer_id": "CUST00412",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 77350.17
+  },
+  {
+    "customer_id": "CUST00413",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 203703.27
+  },
+  {
+    "customer_id": "CUST00414",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 142809.49
+  },
+  {
+    "customer_id": "CUST00415",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 320273.12
+  },
+  {
+    "customer_id": "CUST00416",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 42472.7
+  },
+  {
+    "customer_id": "CUST00417",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 44513.23
+  },
+  {
+    "customer_id": "CUST00418",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 49247.42
+  },
+  {
+    "customer_id": "CUST00419",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 83198.71
+  },
+  {
+    "customer_id": "CUST00420",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 255992.48
+  },
+  {
+    "customer_id": "CUST00421",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 67903.61
+  },
+  {
+    "customer_id": "CUST00422",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 68780.63
+  },
+  {
+    "customer_id": "CUST00423",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 126801.12
+  },
+  {
+    "customer_id": "CUST00424",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 163716.78
+  },
+  {
+    "customer_id": "CUST00425",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 25794.72
+  },
+  {
+    "customer_id": "CUST00426",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 184209.49
+  },
+  {
+    "customer_id": "CUST00427",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 66627.34
+  },
+  {
+    "customer_id": "CUST00428",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 92831.86
+  },
+  {
+    "customer_id": "CUST00429",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 231181.52
+  },
+  {
+    "customer_id": "CUST00430",
+    "gender": null,
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 86693.47
+  },
+  {
+    "customer_id": "CUST00431",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 39374.66
+  },
+  {
+    "customer_id": "CUST00432",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 40768.17
+  },
+  {
+    "customer_id": "CUST00433",
+    "gender": null,
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00434",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 80771.64
+  },
+  {
+    "customer_id": "CUST00435",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 102301.94
+  },
+  {
+    "customer_id": "CUST00436",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 77593.06
+  },
+  {
+    "customer_id": "CUST00437",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 207909.07
+  },
+  {
+    "customer_id": "CUST00438",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 100193.68
+  },
+  {
+    "customer_id": "CUST00439",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 34276.44
+  },
+  {
+    "customer_id": "CUST00440",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 161122.43
+  },
+  {
+    "customer_id": "CUST00441",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 309824.9
+  },
+  {
+    "customer_id": "CUST00442",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 108332.3
+  },
+  {
+    "customer_id": "CUST00443",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 113496.83
+  },
+  {
+    "customer_id": "CUST00444",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 61825.36
+  },
+  {
+    "customer_id": "CUST00445",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 85351.18
+  },
+  {
+    "customer_id": "CUST00446",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 133482.01
+  },
+  {
+    "customer_id": "CUST00447",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 194672.52
+  },
+  {
+    "customer_id": "CUST00448",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 129004.19
+  },
+  {
+    "customer_id": "CUST00449",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 293849.95
+  },
+  {
+    "customer_id": "CUST00450",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 104723.85
+  },
+  {
+    "customer_id": "CUST00451",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 50361.52
+  },
+  {
+    "customer_id": "CUST00452",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 51234.42
+  },
+  {
+    "customer_id": "CUST00453",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 207035.81
+  },
+  {
+    "customer_id": "CUST00454",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 180639.96
+  },
+  {
+    "customer_id": "CUST00455",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 36799.43
+  },
+  {
+    "customer_id": "CUST00456",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 87054.97
+  },
+  {
+    "customer_id": "CUST00457",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 88972.6
+  },
+  {
+    "customer_id": "CUST00458",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 62886.09
+  },
+  {
+    "customer_id": "CUST00459",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 42352.22
+  },
+  {
+    "customer_id": "CUST00460",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 62058.79
+  },
+  {
+    "customer_id": "CUST00461",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 55714.23
+  },
+  {
+    "customer_id": "CUST00462",
+    "gender": null,
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 42964.05
+  },
+  {
+    "customer_id": "CUST00463",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 162338.54
+  },
+  {
+    "customer_id": "CUST00464",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": null,
+    "annual_income": 116981.13
+  },
+  {
+    "customer_id": "CUST00465",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 74721.74
+  },
+  {
+    "customer_id": "CUST00466",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 28499.99
+  },
+  {
+    "customer_id": "CUST00467",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82500.06
+  },
+  {
+    "customer_id": "CUST00468",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 134946.46
+  },
+  {
+    "customer_id": "CUST00469",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 63473.24
+  },
+  {
+    "customer_id": "CUST00470",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00471",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 91691.67
+  },
+  {
+    "customer_id": "CUST00472",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 120697.33
+  },
+  {
+    "customer_id": "CUST00473",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 29733.85
+  },
+  {
+    "customer_id": "CUST00474",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 222438.4
+  },
+  {
+    "customer_id": "CUST00475",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00476",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 76598.32
+  },
+  {
+    "customer_id": "CUST00477",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 200538.72
+  },
+  {
+    "customer_id": "CUST00478",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 106427.09
+  },
+  {
+    "customer_id": "CUST00479",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 190547.13
+  },
+  {
+    "customer_id": "CUST00480",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 250748.91
+  },
+  {
+    "customer_id": "CUST00481",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 41117.72
+  },
+  {
+    "customer_id": "CUST00482",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 169604.81
+  },
+  {
+    "customer_id": "CUST00483",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 218664.12
+  },
+  {
+    "customer_id": "CUST00484",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 78788.05
+  },
+  {
+    "customer_id": "CUST00485",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82641.86
+  },
+  {
+    "customer_id": "CUST00486",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 31325.06
+  },
+  {
+    "customer_id": "CUST00487",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 157731.21
+  },
+  {
+    "customer_id": "CUST00488",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 21570.44
+  },
+  {
+    "customer_id": "CUST00489",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00490",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 42167.22
+  },
+  {
+    "customer_id": "CUST00491",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00492",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 125212.06
+  },
+  {
+    "customer_id": "CUST00493",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 180842.29
+  },
+  {
+    "customer_id": "CUST00494",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 60617.19
+  },
+  {
+    "customer_id": "CUST00495",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 44352.65
+  },
+  {
+    "customer_id": "CUST00496",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 34263.18
+  },
+  {
+    "customer_id": "CUST00497",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 189989.07
+  },
+  {
+    "customer_id": "CUST00498",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 146937.71
+  },
+  {
+    "customer_id": "CUST00499",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 150098.62
+  },
+  {
+    "customer_id": "CUST00500",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 117578.96
+  },
+  {
+    "customer_id": "CUST00501",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 136806.52
+  },
+  {
+    "customer_id": "CUST00502",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82867.73
+  },
+  {
+    "customer_id": "CUST00503",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 123275.92
+  },
+  {
+    "customer_id": "CUST00504",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 59035.71
+  },
+  {
+    "customer_id": "CUST00505",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 80367.1
+  },
+  {
+    "customer_id": "CUST00506",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 612924.9
+  },
+  {
+    "customer_id": "CUST00507",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 101048.19
+  },
+  {
+    "customer_id": "CUST00508",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 30243.23
+  },
+  {
+    "customer_id": "CUST00509",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 77253.38
+  },
+  {
+    "customer_id": "CUST00510",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 52338.45
+  },
+  {
+    "customer_id": "CUST00511",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 108611.34
+  },
+  {
+    "customer_id": "CUST00512",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 57894.9
+  },
+  {
+    "customer_id": "CUST00513",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 86933.71
+  },
+  {
+    "customer_id": "CUST00514",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 63328.83
+  },
+  {
+    "customer_id": "CUST00515",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 111113.83
+  },
+  {
+    "customer_id": "CUST00516",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 67748.71
+  },
+  {
+    "customer_id": "CUST00517",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 122287.25
+  },
+  {
+    "customer_id": "CUST00518",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 317790.89
+  },
+  {
+    "customer_id": "CUST00519",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 49382.56
+  },
+  {
+    "customer_id": "CUST00520",
+    "gender": null,
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 152407.5
+  },
+  {
+    "customer_id": "CUST00521",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 22658.77
+  },
+  {
+    "customer_id": "CUST00522",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 85848.31
+  },
+  {
+    "customer_id": "CUST00523",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 113248.85
+  },
+  {
+    "customer_id": "CUST00524",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 63019.05
+  },
+  {
+    "customer_id": "CUST00525",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 33777.98
+  },
+  {
+    "customer_id": "CUST00526",
+    "gender": null,
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 96488.21
+  },
+  {
+    "customer_id": "CUST00527",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 247525.59
+  },
+  {
+    "customer_id": "CUST00528",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 90411.83
+  },
+  {
+    "customer_id": "CUST00529",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 138018.67
+  },
+  {
+    "customer_id": "CUST00530",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 194099.93
+  },
+  {
+    "customer_id": "CUST00531",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 434905.8
+  },
+  {
+    "customer_id": "CUST00532",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00533",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 55856.08
+  },
+  {
+    "customer_id": "CUST00534",
+    "gender": null,
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00535",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 142808.8
+  },
+  {
+    "customer_id": "CUST00536",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 24528.21
+  },
+  {
+    "customer_id": "CUST00537",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 146130.5
+  },
+  {
+    "customer_id": "CUST00538",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 107899.81
+  },
+  {
+    "customer_id": "CUST00539",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 71656.09
+  },
+  {
+    "customer_id": "CUST00540",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 127427.9
+  },
+  {
+    "customer_id": "CUST00541",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 168348.17
+  },
+  {
+    "customer_id": "CUST00542",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 182921.63
+  },
+  {
+    "customer_id": "CUST00543",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 99594.08
+  },
+  {
+    "customer_id": "CUST00544",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 120044.74
+  },
+  {
+    "customer_id": "CUST00545",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 117359.02
+  },
+  {
+    "customer_id": "CUST00546",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 206636.89
+  },
+  {
+    "customer_id": "CUST00547",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 124085.95
+  },
+  {
+    "customer_id": "CUST00548",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 145384.03
+  },
+  {
+    "customer_id": "CUST00549",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 168652.61
+  },
+  {
+    "customer_id": "CUST00550",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 319700.03
+  },
+  {
+    "customer_id": "CUST00551",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 69460.33
+  },
+  {
+    "customer_id": "CUST00552",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 261823.32
+  },
+  {
+    "customer_id": "CUST00553",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 5226004.87
+  },
+  {
+    "customer_id": "CUST00554",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 72169.61
+  },
+  {
+    "customer_id": "CUST00555",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 86675.45
+  },
+  {
+    "customer_id": "CUST00556",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 76338.25
+  },
+  {
+    "customer_id": "CUST00557",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 146405.15
+  },
+  {
+    "customer_id": "CUST00558",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 32305.54
+  },
+  {
+    "customer_id": "CUST00559",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00560",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 83768.7
+  },
+  {
+    "customer_id": "CUST00561",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 79486.57
+  },
+  {
+    "customer_id": "CUST00562",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 79007.85
+  },
+  {
+    "customer_id": "CUST00563",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 73603.23
+  },
+  {
+    "customer_id": "CUST00564",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 157382.02
+  },
+  {
+    "customer_id": "CUST00565",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 136345.38
+  },
+  {
+    "customer_id": "CUST00566",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00567",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 157622.78
+  },
+  {
+    "customer_id": "CUST00568",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 51095.24
+  },
+  {
+    "customer_id": "CUST00569",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 89141.28
+  },
+  {
+    "customer_id": "CUST00570",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 83638.64
+  },
+  {
+    "customer_id": "CUST00571",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 115052.4
+  },
+  {
+    "customer_id": "CUST00572",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 1685623.39
+  },
+  {
+    "customer_id": "CUST00573",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 110359.78
+  },
+  {
+    "customer_id": "CUST00574",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 110535.84
+  },
+  {
+    "customer_id": "CUST00575",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 544157.31
+  },
+  {
+    "customer_id": "CUST00576",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 160548.35
+  },
+  {
+    "customer_id": "CUST00577",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 70168.65
+  },
+  {
+    "customer_id": "CUST00578",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 41183.55
+  },
+  {
+    "customer_id": "CUST00579",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 145327.83
+  },
+  {
+    "customer_id": "CUST00580",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 123636.4
+  },
+  {
+    "customer_id": "CUST00581",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 218392.89
+  },
+  {
+    "customer_id": "CUST00582",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 23000.07
+  },
+  {
+    "customer_id": "CUST00583",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 92947.52
+  },
+  {
+    "customer_id": "CUST00584",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 105243.09
+  },
+  {
+    "customer_id": "CUST00585",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 39873.74
+  },
+  {
+    "customer_id": "CUST00586",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 93717.68
+  },
+  {
+    "customer_id": "CUST00587",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 201219.9
+  },
+  {
+    "customer_id": "CUST00588",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 345127.37
+  },
+  {
+    "customer_id": "CUST00589",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 177983.15
+  },
+  {
+    "customer_id": "CUST00590",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 81252.52
+  },
+  {
+    "customer_id": "CUST00591",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 210430.16
+  },
+  {
+    "customer_id": "CUST00592",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 170559.85
+  },
+  {
+    "customer_id": "CUST00593",
+    "gender": null,
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 73818.57
+  },
+  {
+    "customer_id": "CUST00594",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 69628.02
+  },
+  {
+    "customer_id": "CUST00595",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 89223.41
+  },
+  {
+    "customer_id": "CUST00596",
+    "gender": null,
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 52548.43
+  },
+  {
+    "customer_id": "CUST00597",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 81922.16
+  },
+  {
+    "customer_id": "CUST00598",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 132197.43
+  },
+  {
+    "customer_id": "CUST00599",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 184076.07
+  },
+  {
+    "customer_id": "CUST00600",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 78644.17
+  },
+  {
+    "customer_id": "CUST00601",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 227078.83
+  },
+  {
+    "customer_id": "CUST00602",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 145810.52
+  },
+  {
+    "customer_id": "CUST00603",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 149850.26
+  },
+  {
+    "customer_id": "CUST00604",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 56873.96
+  },
+  {
+    "customer_id": "CUST00605",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00606",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 1488978.14
+  },
+  {
+    "customer_id": "CUST00607",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00608",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00609",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 81938.87
+  },
+  {
+    "customer_id": "CUST00610",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 53583.55
+  },
+  {
+    "customer_id": "CUST00611",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 178613.64
+  },
+  {
+    "customer_id": "CUST00612",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 56979.5
+  },
+  {
+    "customer_id": "CUST00613",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 908031.18
+  },
+  {
+    "customer_id": "CUST00614",
+    "gender": null,
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 75361.34
+  },
+  {
+    "customer_id": "CUST00615",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 147631.99
+  },
+  {
+    "customer_id": "CUST00616",
+    "gender": null,
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 160175.1
+  },
+  {
+    "customer_id": "CUST00617",
+    "gender": null,
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 67081.06
+  },
+  {
+    "customer_id": "CUST00618",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 96729.7
+  },
+  {
+    "customer_id": "CUST00619",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 41521.44
+  },
+  {
+    "customer_id": "CUST00620",
+    "gender": null,
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 273847.29
+  },
+  {
+    "customer_id": "CUST00621",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 187362.75
+  },
+  {
+    "customer_id": "CUST00622",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 42730.86
+  },
+  {
+    "customer_id": "CUST00623",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 58680.19
+  },
+  {
+    "customer_id": "CUST00624",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 91044.99
+  },
+  {
+    "customer_id": "CUST00625",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 101038.45
+  },
+  {
+    "customer_id": "CUST00626",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 65406.0
+  },
+  {
+    "customer_id": "CUST00627",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 49664.38
+  },
+  {
+    "customer_id": "CUST00628",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 125118.78
+  },
+  {
+    "customer_id": "CUST00629",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 280321.01
+  },
+  {
+    "customer_id": "CUST00630",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": null,
+    "annual_income": 102007.26
+  },
+  {
+    "customer_id": "CUST00631",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82865.38
+  },
+  {
+    "customer_id": "CUST00632",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 77799.97
+  },
+  {
+    "customer_id": "CUST00633",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 51121.77
+  },
+  {
+    "customer_id": "CUST00634",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 65960.35
+  },
+  {
+    "customer_id": "CUST00635",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 195177.88
+  },
+  {
+    "customer_id": "CUST00636",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 28495.17
+  },
+  {
+    "customer_id": "CUST00637",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 102956.52
+  },
+  {
+    "customer_id": "CUST00638",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 100385.47
+  },
+  {
+    "customer_id": "CUST00639",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 105983.6
+  },
+  {
+    "customer_id": "CUST00640",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 152733.62
+  },
+  {
+    "customer_id": "CUST00641",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 663215.56
+  },
+  {
+    "customer_id": "CUST00642",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 75178.78
+  },
+  {
+    "customer_id": "CUST00643",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 66571.13
+  },
+  {
+    "customer_id": "CUST00644",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 215131.82
+  },
+  {
+    "customer_id": "CUST00645",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 184357.33
+  },
+  {
+    "customer_id": "CUST00646",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00647",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 83400.28
+  },
+  {
+    "customer_id": "CUST00648",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 67310.55
+  },
+  {
+    "customer_id": "CUST00649",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 129560.1
+  },
+  {
+    "customer_id": "CUST00650",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 127696.28
+  },
+  {
+    "customer_id": "CUST00651",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 144612.5
+  },
+  {
+    "customer_id": "CUST00652",
+    "gender": null,
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 164107.75
+  },
+  {
+    "customer_id": "CUST00653",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 143774.9
+  },
+  {
+    "customer_id": "CUST00654",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 188154.55
+  },
+  {
+    "customer_id": "CUST00655",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 203781.41
+  },
+  {
+    "customer_id": "CUST00656",
+    "gender": null,
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 205974.33
+  },
+  {
+    "customer_id": "CUST00657",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 25417.6
+  },
+  {
+    "customer_id": "CUST00658",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 113485.29
+  },
+  {
+    "customer_id": "CUST00659",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 56730.88
+  },
+  {
+    "customer_id": "CUST00660",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00661",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 25099.9
+  },
+  {
+    "customer_id": "CUST00662",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 238359.46
+  },
+  {
+    "customer_id": "CUST00663",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 58757.86
+  },
+  {
+    "customer_id": "CUST00664",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00665",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 122240.98
+  },
+  {
+    "customer_id": "CUST00666",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00667",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 287113.7
+  },
+  {
+    "customer_id": "CUST00668",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 223646.04
+  },
+  {
+    "customer_id": "CUST00669",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 72656.58
+  },
+  {
+    "customer_id": "CUST00670",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 184515.91
+  },
+  {
+    "customer_id": "CUST00671",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 71170.09
+  },
+  {
+    "customer_id": "CUST00672",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 70802.62
+  },
+  {
+    "customer_id": "CUST00673",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 151525.75
+  },
+  {
+    "customer_id": "CUST00674",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 236452.98
+  },
+  {
+    "customer_id": "CUST00675",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 75762.33
+  },
+  {
+    "customer_id": "CUST00676",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 79303.91
+  },
+  {
+    "customer_id": "CUST00677",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 118269.69
+  },
+  {
+    "customer_id": "CUST00678",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 57734.24
+  },
+  {
+    "customer_id": "CUST00679",
+    "gender": null,
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 252520.13
+  },
+  {
+    "customer_id": "CUST00680",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 57403.95
+  },
+  {
+    "customer_id": "CUST00681",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 67513.56
+  },
+  {
+    "customer_id": "CUST00682",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 285028.21
+  },
+  {
+    "customer_id": "CUST00683",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 112280.23
+  },
+  {
+    "customer_id": "CUST00684",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 316839.32
+  },
+  {
+    "customer_id": "CUST00685",
+    "gender": null,
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 86546.19
+  },
+  {
+    "customer_id": "CUST00686",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 4208259.54
+  },
+  {
+    "customer_id": "CUST00687",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 142827.09
+  },
+  {
+    "customer_id": "CUST00688",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 62852.02
+  },
+  {
+    "customer_id": "CUST00689",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 62273.88
+  },
+  {
+    "customer_id": "CUST00690",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 41178.65
+  },
+  {
+    "customer_id": "CUST00691",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 43972.12
+  },
+  {
+    "customer_id": "CUST00692",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 66455.05
+  },
+  {
+    "customer_id": "CUST00693",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 54450.15
+  },
+  {
+    "customer_id": "CUST00694",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 21020.24
+  },
+  {
+    "customer_id": "CUST00695",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 163556.31
+  },
+  {
+    "customer_id": "CUST00696",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00697",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00698",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 49962.11
+  },
+  {
+    "customer_id": "CUST00699",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 265156.44
+  },
+  {
+    "customer_id": "CUST00700",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 88707.45
+  },
+  {
+    "customer_id": "CUST00701",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 59877.75
+  },
+  {
+    "customer_id": "CUST00702",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 113499.27
+  },
+  {
+    "customer_id": "CUST00703",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 109660.39
+  },
+  {
+    "customer_id": "CUST00704",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 21990.15
+  },
+  {
+    "customer_id": "CUST00705",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 96899.8
+  },
+  {
+    "customer_id": "CUST00706",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 106119.75
+  },
+  {
+    "customer_id": "CUST00707",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 78649.4
+  },
+  {
+    "customer_id": "CUST00708",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 44673.11
+  },
+  {
+    "customer_id": "CUST00709",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 45469.78
+  },
+  {
+    "customer_id": "CUST00710",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 134381.66
+  },
+  {
+    "customer_id": "CUST00711",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 155898.52
+  },
+  {
+    "customer_id": "CUST00712",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 75447.65
+  },
+  {
+    "customer_id": "CUST00713",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 124167.98
+  },
+  {
+    "customer_id": "CUST00714",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00715",
+    "gender": null,
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 59163.29
+  },
+  {
+    "customer_id": "CUST00716",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 112274.06
+  },
+  {
+    "customer_id": "CUST00717",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 49540.36
+  },
+  {
+    "customer_id": "CUST00718",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 307512.33
+  },
+  {
+    "customer_id": "CUST00719",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 41668.13
+  },
+  {
+    "customer_id": "CUST00720",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 117042.97
+  },
+  {
+    "customer_id": "CUST00721",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 108027.77
+  },
+  {
+    "customer_id": "CUST00722",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 1045742.7
+  },
+  {
+    "customer_id": "CUST00723",
+    "gender": null,
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 3030609.66
+  },
+  {
+    "customer_id": "CUST00724",
+    "gender": null,
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 19698.02
+  },
+  {
+    "customer_id": "CUST00725",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 126378.83
+  },
+  {
+    "customer_id": "CUST00726",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 83782.0
+  },
+  {
+    "customer_id": "CUST00727",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 140138.36
+  },
+  {
+    "customer_id": "CUST00728",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 102008.29
+  },
+  {
+    "customer_id": "CUST00729",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 94370.87
+  },
+  {
+    "customer_id": "CUST00730",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 47839.7
+  },
+  {
+    "customer_id": "CUST00731",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 65914.75
+  },
+  {
+    "customer_id": "CUST00732",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 646226.88
+  },
+  {
+    "customer_id": "CUST00733",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 140907.83
+  },
+  {
+    "customer_id": "CUST00734",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 185638.39
+  },
+  {
+    "customer_id": "CUST00735",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 79926.43
+  },
+  {
+    "customer_id": "CUST00736",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 59079.21
+  },
+  {
+    "customer_id": "CUST00737",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 157291.6
+  },
+  {
+    "customer_id": "CUST00738",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 31500.83
+  },
+  {
+    "customer_id": "CUST00739",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 66806.58
+  },
+  {
+    "customer_id": "CUST00740",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 79798.08
+  },
+  {
+    "customer_id": "CUST00741",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 174031.82
+  },
+  {
+    "customer_id": "CUST00742",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 126529.1
+  },
+  {
+    "customer_id": "CUST00743",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 74329.27
+  },
+  {
+    "customer_id": "CUST00744",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 123177.76
+  },
+  {
+    "customer_id": "CUST00745",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 82298.56
+  },
+  {
+    "customer_id": "CUST00746",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 187591.62
+  },
+  {
+    "customer_id": "CUST00747",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 113742.69
+  },
+  {
+    "customer_id": "CUST00748",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00749",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 83560.27
+  },
+  {
+    "customer_id": "CUST00750",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 205918.79
+  },
+  {
+    "customer_id": "CUST00751",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 104218.86
+  },
+  {
+    "customer_id": "CUST00752",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 64968.24
+  },
+  {
+    "customer_id": "CUST00753",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 470214.71
+  },
+  {
+    "customer_id": "CUST00754",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 216603.83
+  },
+  {
+    "customer_id": "CUST00755",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 113617.63
+  },
+  {
+    "customer_id": "CUST00756",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 156310.21
+  },
+  {
+    "customer_id": "CUST00757",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 51574.82
+  },
+  {
+    "customer_id": "CUST00758",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 52675.89
+  },
+  {
+    "customer_id": "CUST00759",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 192616.06
+  },
+  {
+    "customer_id": "CUST00760",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 99000.33
+  },
+  {
+    "customer_id": "CUST00761",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 89905.06
+  },
+  {
+    "customer_id": "CUST00762",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 83053.26
+  },
+  {
+    "customer_id": "CUST00763",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 108146.33
+  },
+  {
+    "customer_id": "CUST00764",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 84749.1
+  },
+  {
+    "customer_id": "CUST00765",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 29164.73
+  },
+  {
+    "customer_id": "CUST00766",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 230850.4
+  },
+  {
+    "customer_id": "CUST00767",
+    "gender": "Other",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 92379.82
+  },
+  {
+    "customer_id": "CUST00768",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 296237.62
+  },
+  {
+    "customer_id": "CUST00769",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 34292.51
+  },
+  {
+    "customer_id": "CUST00770",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 34211.89
+  },
+  {
+    "customer_id": "CUST00771",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 83679.72
+  },
+  {
+    "customer_id": "CUST00772",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 177462.82
+  },
+  {
+    "customer_id": "CUST00773",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 47486.45
+  },
+  {
+    "customer_id": "CUST00774",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 46393.43
+  },
+  {
+    "customer_id": "CUST00775",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00776",
+    "gender": null,
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 81819.9
+  },
+  {
+    "customer_id": "CUST00777",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 136823.62
+  },
+  {
+    "customer_id": "CUST00778",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 82704.57
+  },
+  {
+    "customer_id": "CUST00779",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 124378.22
+  },
+  {
+    "customer_id": "CUST00780",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 224062.42
+  },
+  {
+    "customer_id": "CUST00781",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 47546.9
+  },
+  {
+    "customer_id": "CUST00782",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 200962.22
+  },
+  {
+    "customer_id": "CUST00783",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 35507.94
+  },
+  {
+    "customer_id": "CUST00784",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 142287.07
+  },
+  {
+    "customer_id": "CUST00785",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 231320.97
+  },
+  {
+    "customer_id": "CUST00786",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 72081.97
+  },
+  {
+    "customer_id": "CUST00787",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 145325.75
+  },
+  {
+    "customer_id": "CUST00788",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00789",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 140256.57
+  },
+  {
+    "customer_id": "CUST00790",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 25460.93
+  },
+  {
+    "customer_id": "CUST00791",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 108802.98
+  },
+  {
+    "customer_id": "CUST00792",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 125145.78
+  },
+  {
+    "customer_id": "CUST00793",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 221197.04
+  },
+  {
+    "customer_id": "CUST00794",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 171983.41
+  },
+  {
+    "customer_id": "CUST00795",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 89613.24
+  },
+  {
+    "customer_id": "CUST00796",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 115941.25
+  },
+  {
+    "customer_id": "CUST00797",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 41453.61
+  },
+  {
+    "customer_id": "CUST00798",
+    "gender": null,
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 264724.51
+  },
+  {
+    "customer_id": "CUST00799",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00800",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 32320.58
+  },
+  {
+    "customer_id": "CUST00801",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 114415.54
+  },
+  {
+    "customer_id": "CUST00802",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 119779.07
+  },
+  {
+    "customer_id": "CUST00803",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 62046.15
+  },
+  {
+    "customer_id": "CUST00804",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 104623.07
+  },
+  {
+    "customer_id": "CUST00805",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 58414.06
+  },
+  {
+    "customer_id": "CUST00806",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 42499.24
+  },
+  {
+    "customer_id": "CUST00807",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 68322.32
+  },
+  {
+    "customer_id": "CUST00808",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 109420.57
+  },
+  {
+    "customer_id": "CUST00809",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 172301.14
+  },
+  {
+    "customer_id": "CUST00810",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 102938.92
+  },
+  {
+    "customer_id": "CUST00811",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00812",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 145687.89
+  },
+  {
+    "customer_id": "CUST00813",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 53037.85
+  },
+  {
+    "customer_id": "CUST00814",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 145025.06
+  },
+  {
+    "customer_id": "CUST00815",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 147450.24
+  },
+  {
+    "customer_id": "CUST00816",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 280710.91
+  },
+  {
+    "customer_id": "CUST00817",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 126297.13
+  },
+  {
+    "customer_id": "CUST00818",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 47060.8
+  },
+  {
+    "customer_id": "CUST00819",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 70795.56
+  },
+  {
+    "customer_id": "CUST00820",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 32482.79
+  },
+  {
+    "customer_id": "CUST00821",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 1275146.73
+  },
+  {
+    "customer_id": "CUST00822",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 266300.47
+  },
+  {
+    "customer_id": "CUST00823",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 23513.07
+  },
+  {
+    "customer_id": "CUST00824",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 273139.57
+  },
+  {
+    "customer_id": "CUST00825",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00826",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 51743.34
+  },
+  {
+    "customer_id": "CUST00827",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 115152.98
+  },
+  {
+    "customer_id": "CUST00828",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 52754.45
+  },
+  {
+    "customer_id": "CUST00829",
+    "gender": null,
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 128572.97
+  },
+  {
+    "customer_id": "CUST00830",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 102540.86
+  },
+  {
+    "customer_id": "CUST00831",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 120283.43
+  },
+  {
+    "customer_id": "CUST00832",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 56876.44
+  },
+  {
+    "customer_id": "CUST00833",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 62069.35
+  },
+  {
+    "customer_id": "CUST00834",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 133398.06
+  },
+  {
+    "customer_id": "CUST00835",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 73010.91
+  },
+  {
+    "customer_id": "CUST00836",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 107948.62
+  },
+  {
+    "customer_id": "CUST00837",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 129545.85
+  },
+  {
+    "customer_id": "CUST00838",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 86386.48
+  },
+  {
+    "customer_id": "CUST00839",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 197414.47
+  },
+  {
+    "customer_id": "CUST00840",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 88315.39
+  },
+  {
+    "customer_id": "CUST00841",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 86738.64
+  },
+  {
+    "customer_id": "CUST00842",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 67573.89
+  },
+  {
+    "customer_id": "CUST00843",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 184239.02
+  },
+  {
+    "customer_id": "CUST00844",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00845",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 209545.07
+  },
+  {
+    "customer_id": "CUST00846",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 108865.41
+  },
+  {
+    "customer_id": "CUST00847",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 493489.51
+  },
+  {
+    "customer_id": "CUST00848",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 66418.05
+  },
+  {
+    "customer_id": "CUST00849",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 212164.32
+  },
+  {
+    "customer_id": "CUST00850",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 134073.73
+  },
+  {
+    "customer_id": "CUST00851",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 72529.41
+  },
+  {
+    "customer_id": "CUST00852",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00853",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 131264.86
+  },
+  {
+    "customer_id": "CUST00854",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 80889.3
+  },
+  {
+    "customer_id": "CUST00855",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 127639.93
+  },
+  {
+    "customer_id": "CUST00856",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 198404.86
+  },
+  {
+    "customer_id": "CUST00857",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 134163.23
+  },
+  {
+    "customer_id": "CUST00858",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 76763.83
+  },
+  {
+    "customer_id": "CUST00859",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 74213.29
+  },
+  {
+    "customer_id": "CUST00860",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 93671.95
+  },
+  {
+    "customer_id": "CUST00861",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 192427.98
+  },
+  {
+    "customer_id": "CUST00862",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 62801.02
+  },
+  {
+    "customer_id": "CUST00863",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 124901.25
+  },
+  {
+    "customer_id": "CUST00864",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 38658.4
+  },
+  {
+    "customer_id": "CUST00865",
+    "gender": null,
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 730278.99
+  },
+  {
+    "customer_id": "CUST00866",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 154981.73
+  },
+  {
+    "customer_id": "CUST00867",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00868",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 171987.29
+  },
+  {
+    "customer_id": "CUST00869",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 77596.64
+  },
+  {
+    "customer_id": "CUST00870",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 39310.72
+  },
+  {
+    "customer_id": "CUST00871",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 134392.23
+  },
+  {
+    "customer_id": "CUST00872",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 81118.52
+  },
+  {
+    "customer_id": "CUST00873",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 120627.36
+  },
+  {
+    "customer_id": "CUST00874",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 64080.09
+  },
+  {
+    "customer_id": "CUST00875",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 88972.47
+  },
+  {
+    "customer_id": "CUST00876",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00877",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 52695.03
+  },
+  {
+    "customer_id": "CUST00878",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 48418.53
+  },
+  {
+    "customer_id": "CUST00879",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00880",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 60092.57
+  },
+  {
+    "customer_id": "CUST00881",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 225653.98
+  },
+  {
+    "customer_id": "CUST00882",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 60447.69
+  },
+  {
+    "customer_id": "CUST00883",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 347167.57
+  },
+  {
+    "customer_id": "CUST00884",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 30659.55
+  },
+  {
+    "customer_id": "CUST00885",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 127335.56
+  },
+  {
+    "customer_id": "CUST00886",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 101028.59
+  },
+  {
+    "customer_id": "CUST00887",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 47721.39
+  },
+  {
+    "customer_id": "CUST00888",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 70929.45
+  },
+  {
+    "customer_id": "CUST00889",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 84392.27
+  },
+  {
+    "customer_id": "CUST00890",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 114678.03
+  },
+  {
+    "customer_id": "CUST00891",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 56283.12
+  },
+  {
+    "customer_id": "CUST00892",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 127413.4
+  },
+  {
+    "customer_id": "CUST00893",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 106067.86
+  },
+  {
+    "customer_id": "CUST00894",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 157552.0
+  },
+  {
+    "customer_id": "CUST00895",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 58840.33
+  },
+  {
+    "customer_id": "CUST00896",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 77218.95
+  },
+  {
+    "customer_id": "CUST00897",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 234514.11
+  },
+  {
+    "customer_id": "CUST00898",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 57318.4
+  },
+  {
+    "customer_id": "CUST00899",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 42809.44
+  },
+  {
+    "customer_id": "CUST00900",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 67604.3
+  },
+  {
+    "customer_id": "CUST00901",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 34010.69
+  },
+  {
+    "customer_id": "CUST00902",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 269341.69
+  },
+  {
+    "customer_id": "CUST00903",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 796513.98
+  },
+  {
+    "customer_id": "CUST00904",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 83795.68
+  },
+  {
+    "customer_id": "CUST00905",
+    "gender": null,
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 154124.53
+  },
+  {
+    "customer_id": "CUST00906",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 63873.88
+  },
+  {
+    "customer_id": "CUST00907",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 86720.17
+  },
+  {
+    "customer_id": "CUST00908",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": null,
+    "annual_income": 62870.59
+  },
+  {
+    "customer_id": "CUST00909",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 34440.26
+  },
+  {
+    "customer_id": "CUST00910",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 101768.38
+  },
+  {
+    "customer_id": "CUST00911",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 182669.99
+  },
+  {
+    "customer_id": "CUST00912",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00913",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 171420.49
+  },
+  {
+    "customer_id": "CUST00914",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": 51150.36
+  },
+  {
+    "customer_id": "CUST00915",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 62791.59
+  },
+  {
+    "customer_id": "CUST00916",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 464186.32
+  },
+  {
+    "customer_id": "CUST00917",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 122999.37
+  },
+  {
+    "customer_id": "CUST00918",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 81587.78
+  },
+  {
+    "customer_id": "CUST00919",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 79774.95
+  },
+  {
+    "customer_id": "CUST00920",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 147471.72
+  },
+  {
+    "customer_id": "CUST00921",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 74325.56
+  },
+  {
+    "customer_id": "CUST00922",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 188679.11
+  },
+  {
+    "customer_id": "CUST00923",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 1155653.47
+  },
+  {
+    "customer_id": "CUST00924",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 79245.93
+  },
+  {
+    "customer_id": "CUST00925",
+    "gender": null,
+    "region": "East",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 38911.22
+  },
+  {
+    "customer_id": "CUST00926",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 146967.18
+  },
+  {
+    "customer_id": "CUST00927",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 816650.09
+  },
+  {
+    "customer_id": "CUST00928",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 120407.98
+  },
+  {
+    "customer_id": "CUST00929",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 122734.43
+  },
+  {
+    "customer_id": "CUST00930",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 71865.27
+  },
+  {
+    "customer_id": "CUST00931",
+    "gender": null,
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 90145.07
+  },
+  {
+    "customer_id": "CUST00932",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 74971.94
+  },
+  {
+    "customer_id": "CUST00933",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 208989.37
+  },
+  {
+    "customer_id": "CUST00934",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 83694.44
+  },
+  {
+    "customer_id": "CUST00935",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 68081.17
+  },
+  {
+    "customer_id": "CUST00936",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 217783.87
+  },
+  {
+    "customer_id": "CUST00937",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 204021.92
+  },
+  {
+    "customer_id": "CUST00938",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 113757.53
+  },
+  {
+    "customer_id": "CUST00939",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Unemployed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00940",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 78611.26
+  },
+  {
+    "customer_id": "CUST00941",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 96145.27
+  },
+  {
+    "customer_id": "CUST00942",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 58405.95
+  },
+  {
+    "customer_id": "CUST00943",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00944",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 266066.56
+  },
+  {
+    "customer_id": "CUST00945",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": 138354.14
+  },
+  {
+    "customer_id": "CUST00946",
+    "gender": "Other",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00947",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 129710.52
+  },
+  {
+    "customer_id": "CUST00948",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 110937.6
+  },
+  {
+    "customer_id": "CUST00949",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 129026.99
+  },
+  {
+    "customer_id": "CUST00950",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 60370.68
+  },
+  {
+    "customer_id": "CUST00951",
+    "gender": "Other",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 98914.83
+  },
+  {
+    "customer_id": "CUST00952",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": null,
+    "annual_income": 167687.82
+  },
+  {
+    "customer_id": "CUST00953",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 51948.14
+  },
+  {
+    "customer_id": "CUST00954",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 75397.25
+  },
+  {
+    "customer_id": "CUST00955",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 83057.45
+  },
+  {
+    "customer_id": "CUST00956",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 179695.72
+  },
+  {
+    "customer_id": "CUST00957",
+    "gender": "Other",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 196516.08
+  },
+  {
+    "customer_id": "CUST00958",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 31285.83
+  },
+  {
+    "customer_id": "CUST00959",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 179603.2
+  },
+  {
+    "customer_id": "CUST00960",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 200260.25
+  },
+  {
+    "customer_id": "CUST00961",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 192685.09
+  },
+  {
+    "customer_id": "CUST00962",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 71841.94
+  },
+  {
+    "customer_id": "CUST00963",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 86001.4
+  },
+  {
+    "customer_id": "CUST00964",
+    "gender": null,
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": null,
+    "annual_income": 38543.67
+  },
+  {
+    "customer_id": "CUST00965",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 28086.05
+  },
+  {
+    "customer_id": "CUST00966",
+    "gender": null,
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 79466.54
+  },
+  {
+    "customer_id": "CUST00967",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Primary",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00968",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Unemployed",
+    "annual_income": 109761.12
+  },
+  {
+    "customer_id": "CUST00969",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 161568.39
+  },
+  {
+    "customer_id": "CUST00970",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 619508.36
+  },
+  {
+    "customer_id": "CUST00971",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 77839.6
+  },
+  {
+    "customer_id": "CUST00972",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": null
+  },
+  {
+    "customer_id": "CUST00973",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 818809.26
+  },
+  {
+    "customer_id": "CUST00974",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Primary",
+    "employment_type": "Self-Employed",
+    "annual_income": 112797.05
+  },
+  {
+    "customer_id": "CUST00975",
+    "gender": null,
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 69932.6
+  },
+  {
+    "customer_id": "CUST00976",
+    "gender": "Female",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 2017671.93
+  },
+  {
+    "customer_id": "CUST00977",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 60647.82
+  },
+  {
+    "customer_id": "CUST00978",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 91387.13
+  },
+  {
+    "customer_id": "CUST00979",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 94603.46
+  },
+  {
+    "customer_id": "CUST00980",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 55902.95
+  },
+  {
+    "customer_id": "CUST00981",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 35389.73
+  },
+  {
+    "customer_id": "CUST00982",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Self-Employed",
+    "annual_income": 981224.72
+  },
+  {
+    "customer_id": "CUST00983",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 224409.84
+  },
+  {
+    "customer_id": "CUST00984",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 175701.38
+  },
+  {
+    "customer_id": "CUST00985",
+    "gender": "Male",
+    "region": "South",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 182897.24
+  },
+  {
+    "customer_id": "CUST00986",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 61122.19
+  },
+  {
+    "customer_id": "CUST00987",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 112245.28
+  },
+  {
+    "customer_id": "CUST00988",
+    "gender": "Male",
+    "region": "West",
+    "education_level": "Graduate",
+    "employment_type": null,
+    "annual_income": 42003.33
+  },
+  {
+    "customer_id": "CUST00989",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 109245.07
+  },
+  {
+    "customer_id": "CUST00990",
+    "gender": "Male",
+    "region": "North",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 227128.38
+  },
+  {
+    "customer_id": "CUST00991",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 231399.81
+  },
+  {
+    "customer_id": "CUST00992",
+    "gender": "Female",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 333790.62
+  },
+  {
+    "customer_id": "CUST00993",
+    "gender": null,
+    "region": "North",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 178707.7
+  },
+  {
+    "customer_id": "CUST00994",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Self-Employed",
+    "annual_income": 131327.49
+  },
+  {
+    "customer_id": "CUST00995",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Post-Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 166847.23
+  },
+  {
+    "customer_id": "CUST00996",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 148500.63
+  },
+  {
+    "customer_id": "CUST00997",
+    "gender": "Female",
+    "region": "South",
+    "education_level": "Graduate",
+    "employment_type": "Salaried",
+    "annual_income": 60818.39
+  },
+  {
+    "customer_id": "CUST00998",
+    "gender": "Female",
+    "region": "North",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 39767.37
+  },
+  {
+    "customer_id": "CUST00999",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Graduate",
+    "employment_type": "Unemployed",
+    "annual_income": 167653.6
+  },
+  {
+    "customer_id": "CUST01000",
+    "gender": "Male",
+    "region": "East",
+    "education_level": "Secondary",
+    "employment_type": "Salaried",
+    "annual_income": 346628.53
+  }
+]
